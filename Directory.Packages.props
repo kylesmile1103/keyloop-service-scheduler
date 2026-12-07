@@ -2,8 +2,8 @@
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
-    <AspireVersion>13.6.1</AspireVersion>
-    <AspNetCoreVersion>10.0.12</AspNetCoreVersion>
+    <AspireVersion>17.0.1</AspireVersion>
+    <AspNetCoreVersion>10.0.15</AspNetCoreVersion>
     <EfCoreVersion>10.0.12</EfCoreVersion>
     <OtelVersion>1.19.1</OtelVersion>
     <OtelInstrumentationVersion>1.19.0</OtelInstrumentationVersion>
